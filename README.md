@@ -1,3 +1,5 @@
+[![DOI](https://zenodo.org/badge/github/1491253260.svg)](https://doi.org/10.5281/zenodo.25051955)
+  
 ![Älykkäät teknologiat](https://storage.googleapis.com/seamk-production/2022/04/2b1d63e0-alykkaat-teknologiat_highres_2022-768x336.jpg)
 
 ![Etelä-Pohjanmaan liitto](https://github.com/SeAMKedu/VAIT-tekoaly-rag/raw/refs/heads/main/kuvat/EPLiitto_logo_vaaka_vari.jpg)
