@@ -12,9 +12,9 @@ Sound Drill ML käsittelee WAV-äänitteitä, laskee äänen voimakkuuteen ja ta
 
 ## Julkaisun historiatiedot
 
-| Versio | Muutokset | Tekijä |
+| pvm | Muutokset | Tekijä |
 |---|---|---|
-| 0.1.0 | Äänianalyysi, kuvaajat ja Log-Mel-piirteiden vienti; versio `pyproject.toml`-tiedoston mukaan | Saku Kaarlejärvi |
+| 10.12.2026 | Julkaisu GitHubiin | Saku Kaarlejärvi |
 
 
 ## Sisällysluettelo
